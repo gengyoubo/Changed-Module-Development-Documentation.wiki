@@ -1,5 +1,6 @@
 # SpecialLatex.java
 The very first behavior starts with the fromJSON method of PatreonBenefits, its main behavior is to read the forms/index.json file, but alas it's not in the resources file, it's on some other github repository of LtxProgrammer.
+# github
 https://github.com/[LtxProgrammer/patreon-benefits](https://github.com/LtxProgrammer/patreon-benefits/tree/main)/tree/main
 If you look at index.json you will see the format like this：
 ```
@@ -24,7 +25,6 @@ If you look at index.json you will see the format like this：
       }
     }
 ```
-# github
 location：Player's UUID
 particles：particle effect
 shadowsize：The extent to which shadows are enlarged or reduced
