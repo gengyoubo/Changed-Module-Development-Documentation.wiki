@@ -1,0 +1,1 @@
+# Recognize if a player is latex
