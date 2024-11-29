@@ -1,3 +1,4 @@
+This is a tutorial for people contributing to changed to set up how to set up their own special form, this tutorial will write about the principles of special form implementation.
 # SpecialLatex.java
 The very first behavior starts with the fromJSON method of PatreonBenefits, its main behavior is to read the forms/index.json file, but alas it's not in the resources file, it's on some other github repository of LtxProgrammer.
 # github
